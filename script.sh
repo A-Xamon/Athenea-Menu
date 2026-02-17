@@ -1,5 +1,6 @@
 #!/bin/bash
 
+#Functions
 centrar() {
   cols=$(stty size | cut -d' ' -f2)
   texto="$1"
@@ -7,13 +8,16 @@ centrar() {
   printf "%*s%s\n" "$padding" "" "$texto"
 }
 
+
 clear
 
-# 🎨 Colores (forma fácil)
+# Colors
 verde=$'\e[32m'
 cian=$'\e[36m'
 reset=$'\e[0m'
 
+
+#First menu
 centrar "${cian}ATHENEA MENU${reset}"
 echo
 
